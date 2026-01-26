@@ -1,163 +1,172 @@
 {
-    "skills": [
-        "Html",
-        "CSS",
-        "DSA",
-        "ReactJS",
-        "AngularJS",
-        "NodeJS",
-        "ExpressJS",
-        "MongoDB",
-        "SQL",
-        "PostgreSQL",
-        "NextJS",
-        "GraphQL",
-        "SocketIO",
-        "TailwindCSS",
-        "Java",
-        "C++",
-        "python",
-        "Machine Learning",
-        "AWS",
-        "Django"
-    ],
-    "cv": "Maneesha_FFf_Resume.pdf",
-    "iconLinkList": {
-        "react": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
-        "html":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
-        "nodejs": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg",
-        "graphql": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg",
-        "django":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg",
-        "postgresql": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
-        "socketio": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg",
-        "nextjs": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original-wordmark.svg",
-        "tailwindcss": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
-        "supabase": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
-        "babel": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/babel/babel-original.svg",
-        "apachekafka": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg",
-        "redis": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg",
-        "typescript": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
-        "redux": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg",
-        "javascript":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
-        "github": "https://github.com/ambatimaneesha2002",
-        "linkedin": "https://www.linkedin.com/in/ambati-maneesha-6313b3231/"
+  "skills": [
+    "Html",
+    "CSS",
+    "DSA",
+    "ReactJS",
+    "AngularJS",
+    "NodeJS",
+    "ExpressJS",
+    "MongoDB",
+    "SQL",
+    "PostgreSQL",
+    "NextJS",
+    "GraphQL",
+    "SocketIO",
+    "TailwindCSS",
+    "Java",
+    "C++",
+    "python",
+    "Machine Learning",
+    "AWS",
+    "Django"
+  ],
+  "cv": "Maneesha_FFf_Resume.pdf",
+  "iconLinkList": {
+    "react": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+    "html": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+    "nodejs": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg",
+    "graphql": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg",
+    "django": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg",
+    "postgresql": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+    "socketio": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg",
+    "nextjs": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original-wordmark.svg",
+    "tailwindcss": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+    "supabase": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
+    "babel": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/babel/babel-original.svg",
+    "apachekafka": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg",
+    "redis": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg",
+    "typescript": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+    "redux": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg",
+    "javascript": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+    "github": "https://github.com/ambatimaneesha2002",
+    "linkedin": "https://www.linkedin.com/in/ambati-maneesha-6313b3231/"
+  },
+  "projectListArr": [
+    {
+      "name": "Quiz Builder Platform",
+      "img": "quiz-builder.png",
+      "liveLink": "https://quizbuilder-maneesha.vercel.app/",
+      "githubLink": "https://github.com/ambatimaneesha2002",
+      "completed": true,
+      "techStack": [
+        "react",
+        "nodejs",
+        "nextjs"
+      ],
+      "toolsUsed": [
+        "Next.js",
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "description": "Built an interactive quiz builder platform that allows educators and content creators to create, manage, and share quizzes with ease. Features include real-time quiz taking, automatic scoring, analytics dashboard, and responsive design for all devices."
     },
-    "projectListArr": [
-        {
-            "name": "Next-resort-booking",
-            "img": "visualization.png",
-            "liveLink":"https://next-resort-project.vercel.app/login",
-           
-            "githubLink": "https://github.com/ambatimaneesha2002/data-visualization",
-            "completed": true,
-          "techStack": [
-  "ReactJS",
-  "Redux",
-  "JavaScript",
-  "HTML",
-  "Tailwind CSS",
-  "Django"
-],
-"toolsUsed": [
-  "VS Code",
-  "Git",
-  "GitHub",
-  "Postman"
-]
-,
-            "description": "Developed “Next-Resort”, a full-stack resort booking platform using Next.js that enables users to browse, select, and book resort stays through a seamless and responsive interface. The application implements user authentication, server-side rendering for performance optimization, and secure API handling. It uses MongoDB with Mongoose for efficient data storage and management, while React Hooks handle state management for smooth user interactions. This project streamlines the end-to-end booking experience, ensuring performance, scalability, and data security"
-        },
-        {
-            "name": "Independent Corporate",
-            "img": "independent.png",
-             "liveLink":"https://job23-frontend.onrender.com/",
-            "githubLink": "https://github.com/ambatimaneesha2002/job23/tree/main/27.06",
-            "completed": true,
-            "techStack": [
-                "nodejs",
-                "redux",
-                "react"
-            ],
-            "toolsUsed": [
-                "NodeJS",
-                "Redux",
-                "ReactJS"
-            ],
-            "description": " developed 'Independent Corporates' using the MERN stack, a platform that connects freelancers with stakeholders by streamlining the hiring process. Key features include profile reviews, ratings, and a chatbot for efficient communication. This project addresses the challenges of finding reliable clients and the right talent, enhancing efficiency in the freelance market"
-        },
-        {
-            "name": "smart driving assistant",
-            "img": "bst.png",
-            "completed": true,
-            "githubLink": "https://github.com/ambatimaneesha2002/Binary-search-tree",
-           "techStack": [
-  "Python",
-  "OpenCV",
-  "Dlib",
-  "NumPy",
-  "Computer Vision"
-]
-,
-           "toolsUsed": [
-  "VS Code",
-  "Webcam",
-  "Python IDLE",
-  "Facial Landmark Detector"
-]
-,
-            "description": "Developed a Driver Drowsiness Detection System that monitors the driver’s eye movements, yawning behavior, and body posture in real time using computer vision techniques. The system detects signs of fatigue such as prolonged eye closure and yawning and immediately triggers an alarm alert to prevent potential accidents. Built using Python and OpenCV, the solution enhances road safety by providing timely warnings and improving driver awareness during long or monotonous drives."
-        }
-    ],
-
-    "educationListArr":[
-        {
-            "name": "Amar EM school",
-            "img": "school.jpg",
-           
-          
-            "completed": true,
-            "place": 
-                
-               "srikakulam,Andhra Pradesh"
-            ,
-            "completed-Year": 
-               
-           " 2017-18"
-            
-           
-        },
-        {
-           "name": "Sri chaitanya college",
-            "img": "college.jpg",
-           
-          
-            "completed": true,
-            "place": 
-                
-               "srikakulam,Andhra Pradesh"
-            ,
-            "completed-Year": 
-               
-           " 2018-20"
-            
-        },
-        {
-           "name": "Army institute of Technology",
-            "img": "engg.jpg",
-           
-          
-            "completed": true,
-            "place": 
-                
-               "Pune,Maharstra"
-            ,
-            "completed-Year": 
-               
-           " 2021-25"
-        }
-    ]
-,
-"experiencesListArr" : [
+    {
+      "name": "Video Streaming Platform",
+      "img": "video-streaming.jpg",
+      "liveLink": "https://video-steamer-frontend.vercel.app/",
+      "githubLink": "https://github.com/ambatimaneesha2002",
+      "completed": true,
+      "techStack": [
+        "react",
+        "nodejs",
+        "redux"
+      ],
+      "toolsUsed": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "FFmpeg"
+      ],
+      "description": "Developed a full-featured video streaming platform with upload, processing, and playback capabilities. Implements adaptive streaming, video transcoding, user authentication, content management, and real-time analytics for viewing statistics."
+    },
+    {
+      "name": "Next-resort-booking",
+      "img": "visualization.png",
+      "liveLink": "https://next-resort-project.vercel.app/login",
+      "githubLink": "https://github.com/ambatimaneesha2002/data-visualization",
+      "completed": true,
+      "techStack": [
+        "ReactJS",
+        "Redux",
+        "JavaScript",
+        "HTML",
+        "Tailwind CSS",
+        "Django"
+      ],
+      "toolsUsed": [
+        "VS Code",
+        "Git",
+        "GitHub",
+        "Postman"
+      ],
+      "description": "Developed “Next-Resort”, a full-stack resort booking platform using Next.js that enables users to browse, select, and book resort stays through a seamless and responsive interface. The application implements user authentication, server-side rendering for performance optimization, and secure API handling. It uses MongoDB with Mongoose for efficient data storage and management, while React Hooks handle state management for smooth user interactions. This project streamlines the end-to-end booking experience, ensuring performance, scalability, and data security"
+    },
+    {
+      "name": "Independent Corporate",
+      "img": "independent.png",
+      "liveLink": "https://job23-frontend.onrender.com/",
+      "githubLink": "https://github.com/ambatimaneesha2002/job23/tree/main/27.06",
+      "completed": true,
+      "techStack": [
+        "nodejs",
+        "redux",
+        "react"
+      ],
+      "toolsUsed": [
+        "NodeJS",
+        "Redux",
+        "ReactJS"
+      ],
+      "description": " developed 'Independent Corporates' using the MERN stack, a platform that connects freelancers with stakeholders by streamlining the hiring process. Key features include profile reviews, ratings, and a chatbot for efficient communication. This project addresses the challenges of finding reliable clients and the right talent, enhancing efficiency in the freelance market"
+    },
+    {
+      "name": "smart driving assistant",
+      "img": "bst.png",
+      "completed": true,
+      "githubLink": "https://github.com/ambatimaneesha2002/Binary-search-tree",
+      "techStack": [
+        "Python",
+        "OpenCV",
+        "Dlib",
+        "NumPy",
+        "Computer Vision"
+      ],
+      "toolsUsed": [
+        "VS Code",
+        "Webcam",
+        "Python IDLE",
+        "Facial Landmark Detector"
+      ],
+      "description": "Developed a Driver Drowsiness Detection System that monitors the driver’s eye movements, yawning behavior, and body posture in real time using computer vision techniques. The system detects signs of fatigue such as prolonged eye closure and yawning and immediately triggers an alarm alert to prevent potential accidents. Built using Python and OpenCV, the solution enhances road safety by providing timely warnings and improving driver awareness during long or monotonous drives."
+    }
+  ],
+  "educationListArr": [
+    {
+      "name": "Amar EM school",
+      "img": "school.jpg",
+      "completed": true,
+      "place": "srikakulam,Andhra Pradesh",
+      "completed-Year": " 2017-18"
+    },
+    {
+      "name": "Sri chaitanya college",
+      "img": "college.jpg",
+      "completed": true,
+      "place": "srikakulam,Andhra Pradesh",
+      "completed-Year": " 2018-20"
+    },
+    {
+      "name": "Army institute of Technology",
+      "img": "engg.jpg",
+      "completed": true,
+      "place": "Pune,Maharstra",
+      "completed-Year": " 2021-25"
+    }
+  ],
+  "experiencesListArr": [
     {
       "company": "The Tann Mann Gaadi Foundation",
       "role": "React js | Internship",
@@ -182,6 +191,18 @@
       "period": "June 2022 - October 2022",
       "side": "right"
     }
+  ],
+  "publicationsListArr": [
+    {
+      "title": "Driver Drowsiness Detection Using Computer Vision and Machine Learning",
+      "authors": "Ambati Maneesha, et al.",
+      "journal": "International Research Journal of Engineering and Technology (IRJET)",
+      "volume": "Volume 10, Issue 10",
+      "year": "2023",
+      "pages": "October 2023",
+      "doi": "IRJET-V10I1065",
+      "pdfLink": "https://www.irjet.net/archives/V10/i10/IRJET-V10I1065.pdf",
+      "abstract": "This paper presents a comprehensive approach to detecting driver drowsiness using computer vision and machine learning techniques. The system monitors eye movements, yawning behavior, and body posture in real-time to identify signs of fatigue and prevent potential accidents."
+    }
   ]
-
 }
