@@ -142,6 +142,11 @@ function App() {
     setErrors(formErrors);
     if (Object.keys(formErrors).length === 0) {
       setIsSending(true);
+      console.log('Sending form data:', {
+        name: formRef.current.user_name.value,
+        email: formRef.current.user_email.value,
+        message: formRef.current.message.value
+      });
       emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, formRef.current, PUBLIC_KEY)
         .then(() => {
           toast.success('Message sent successfully!', { position: "bottom-right", theme: "dark" });
@@ -470,7 +475,7 @@ function App() {
           <p className="contact-tagline">Unlock Your Digital Potential Today</p>
           
           <div className="contact-buttons">
-            <a href="mailto:ambatimaneesha552@gmail.com" className="btn-primary">Get Started</a>
+            <a href="mailto:ambatimaneesha2006@gmail.com" className="btn-primary">Get Started</a>
             <button onClick={() => document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' })} className="btn-secondary">
               Send Message
             </button>
@@ -520,7 +525,7 @@ function App() {
           <a href={iconLinkList.linkedin} target="_blank" rel="noreferrer" className="social-link">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
           </a>
-          <a href="mailto:ambatimaneesha552@gmail.com" className="social-link">
+          <a href="mailto:ambatimaneesha2006@gmail.com" className="social-link">
             <img src="https://img.icons8.com/color/48/gmail--v1.png" alt="Email" />
           </a>
         </div>
@@ -540,7 +545,7 @@ function App() {
                   <img src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${social}/${social}-original.svg`} alt={social} />
                 </a>
               ))}
-              <a href="mailto:ambatimaneesha552@gmail.com" className="footer-social-link">
+              <a href="mailto:ambatimaneesha2006@gmail.com" className="footer-social-link">
                 <img src="https://img.icons8.com/color/48/gmail--v1.png" alt="email" />
               </a>
             </div>
@@ -569,7 +574,7 @@ function App() {
           <div className="footer-column">
             <h4>Get In Touch</h4>
             <ul className="footer-contact">
-              <li>📧 ambatimaneesha552@gmail.com</li>
+              <li>📧 ambatimaneesha2006@gmail.com</li>
               <li>📍 Pune, India</li>
               <li>💼 Open to opportunities</li>
             </ul>
