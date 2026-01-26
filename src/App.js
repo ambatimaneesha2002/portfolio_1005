@@ -96,11 +96,16 @@ function App() {
   const [errors, setErrors] = useState({});
   const [activeNav, setActiveNav] = useState('home');
   const [openFaq, setOpenFaq] = useState(null);
+  const [isSending, setIsSending] = useState(false);
   const formRef = useRef();
 
   const SERVICE_ID = 'service_q1dfvyf';
   const TEMPLATE_ID = 'template_ekuvbwm';
   const PUBLIC_KEY = 'IGn9HDE3zYGPnsn79';
+
+  useEffect(() => {
+    emailjs.init(PUBLIC_KEY);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -123,10 +128,10 @@ function App() {
   const validateForm = () => {
     const form = formRef.current;
     const errors = {};
-    if (!form.name.value.trim()) errors.name = "Name is required";
+    if (!form.user_name.value.trim()) errors.name = "Name is required";
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!form.email.value.trim()) errors.email = "Email is required";
-    else if (!emailRegex.test(form.email.value)) errors.email = "Invalid email";
+    if (!form.user_email.value.trim()) errors.email = "Email is required";
+    else if (!emailRegex.test(form.user_email.value)) errors.email = "Invalid email";
     if (!form.message.value.trim()) errors.message = "Message is required";
     return errors;
   };
@@ -136,13 +141,17 @@ function App() {
     const formErrors = validateForm();
     setErrors(formErrors);
     if (Object.keys(formErrors).length === 0) {
-      emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, formRef.current, { publicKey: PUBLIC_KEY })
+      setIsSending(true);
+      emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, formRef.current, PUBLIC_KEY)
         .then(() => {
           toast.success('Message sent successfully!', { position: "bottom-right", theme: "dark" });
           setErrors({});
           formRef.current.reset();
-        }, () => {
-          toast.error('Error sending message', { position: "bottom-right", theme: "dark" });
+          setIsSending(false);
+        }, (error) => {
+          console.error('EmailJS Error:', error);
+          toast.error('Error sending message. Please try again.', { position: "bottom-right", theme: "dark" });
+          setIsSending(false);
         });
     }
   };
@@ -484,10 +493,21 @@ function App() {
               <textarea name="message" id="message" rows="4" placeholder="Write your message"></textarea>
             </div>
             <div className="form-actions">
-              <button type="button" onClick={() => { formRef.current.reset(); setErrors({}); }} className="btn-secondary">
+              <button 
+                type="button" 
+                onClick={() => { formRef.current.reset(); setErrors({}); }} 
+                className="btn-secondary"
+                disabled={isSending}
+              >
                 Clear
               </button>
-              <button type="submit" className="btn-primary">Send Message</button>
+              <button 
+                type="submit" 
+                className="btn-primary"
+                disabled={isSending}
+              >
+                {isSending ? 'Sending...' : 'Send Message'}
+              </button>
             </div>
           </form>
         </div>
